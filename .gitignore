@@ -1,0 +1,25 @@
+# 密钥
+.env
+.env.*
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 数据和模型产物
+chunks.jsonl
+raw_samples*.csv
+out_one_aug_one_sample*
+
+# 大文件 / 原始资料
+*.pdf
+
+# VSCode
+.vscode/settings.json
+
+# 系统
+.DS_Store
+Thumbs.db
